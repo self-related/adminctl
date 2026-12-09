@@ -1,0 +1,19 @@
+# adminctl
+
+start, stop or restart systemd services
+
+Works with setuid (+s), meaning if set, no root password required.
+
+## Usage:
+- Compile
+
+  ``cargo build --release``
+- Set permissions
+
+  ```
+  sudo chown root target/release/adminctl
+  sudo chmod u+s target/release/adminctl
+  ```
+- Move to /usr/bin or another PATH directory
+
+  ``sudo mv target/release/adminctl /usr/bin``
