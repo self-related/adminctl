@@ -17,3 +17,10 @@ Works with setuid (+s), meaning if set, no root password required.
 - Move to /usr/bin or another PATH directory
 
   ``sudo mv target/release/adminctl /usr/bin``
+
+- Use without sudo
+  ```
+  adminctl start my_service.service
+  adminctl stop my_service.service
+  adminctl restart my_service.service
+  ```
